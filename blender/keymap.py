@@ -3,7 +3,8 @@ keyconfig_data = \
 [("3D View",
   {"space_type": 'VIEW_3D', "region_type": 'WINDOW'},
   {"items":
-   [("view3d.cursor3d", {"type": 'RIGHTMOUSE', "value": 'PRESS', "shift": True}, None),
+   [("wm.sk_screencast_keys", {"type": 'C', "value": 'PRESS', "shift": True, "alt": True}, None),
+    ("view3d.cursor3d", {"type": 'RIGHTMOUSE', "value": 'PRESS', "shift": True}, None),
     ("transform.translate",
      {"type": 'RIGHTMOUSE', "value": 'CLICK_DRAG', "shift": True},
      {"properties":
