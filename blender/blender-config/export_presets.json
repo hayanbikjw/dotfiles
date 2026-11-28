@@ -1,0 +1,8 @@
+{
+  "presets": [
+    {
+      "relative_path": "export_scene.fbx/Unity.py",
+      "content": "import bpy\nop = bpy.context.active_operator\n\nop.filepath = 'D:\\\\modeling\\\\kawakaze\\\\monochrome\\\\kawakaze_monochrome.fbx'\nop.use_selection = True\nop.use_visible = False\nop.use_active_collection = False\nop.collection = ''\nop.global_scale = 1.0\nop.apply_unit_scale = True\nop.apply_scale_options = 'FBX_SCALE_NONE'\nop.use_space_transform = True\nop.bake_space_transform = True\nop.object_types = {'MESH', 'ARMATURE'}\nop.use_mesh_modifiers = True\nop.use_mesh_modifiers_render = True\nop.mesh_smooth_type = 'OFF'\nop.colors_type = 'SRGB'\nop.prioritize_active_color = False\nop.use_subsurf = False\nop.use_mesh_edges = False\nop.use_tspace = False\nop.use_triangles = False\nop.use_custom_props = False\nop.add_leaf_bones = False\nop.primary_bone_axis = 'Y'\nop.secondary_bone_axis = 'X'\nop.use_armature_deform_only = True\nop.armature_nodetype = 'NULL'\nop.bake_anim = True\nop.bake_anim_use_all_bones = True\nop.bake_anim_use_nla_strips = True\nop.bake_anim_use_all_actions = True\nop.bake_anim_force_startend_keying = True\nop.bake_anim_step = 1.0\nop.bake_anim_simplify_factor = 1.0\nop.path_mode = 'COPY'\nop.embed_textures = True\nop.batch_mode = 'OFF'\nop.use_batch_own_dir = False\nop.axis_forward = '-Z'\nop.axis_up = 'Y'\n"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "installed_addons": [
+    {
+      "module": "io_mesh_uv_layout",
+      "is_extension": false
+    },
+    {
+      "module": "io_scene_fbx",
+      "is_extension": false
+    },
+    {
+      "module": "cycles",
+      "is_extension": false
+    },
+    {
+      "module": "pose_library",
+      "is_extension": false
+    },
+    {
+      "module": "bl_pkg",
+      "is_extension": false
+    },
+    {
+      "module": "bl_ext.blender_org.f2",
+      "is_extension": true,
+      "repo": "blender_org",
+      "package": "f2"
+    },
+    {
+      "module": "bl_ext.blender_org.auto_mirror",
+      "is_extension": true,
+      "repo": "blender_org",
+      "package": "auto_mirror"
+    },
+    {
+      "module": "bl_ext.blender_org.looptools",
+      "is_extension": true,
+      "repo": "blender_org",
+      "package": "looptools"
+    },
+    {
+      "module": "bl_ext.blender_org.EdgeFlow",
+      "is_extension": true,
+      "repo": "blender_org",
+      "package": "EdgeFlow"
+    },
+    {
+      "module": "node_wrangler",
+      "is_extension": false
+    },
+    {
+      "module": "bl_ext.blender_org.mio3_uv",
+      "is_extension": true,
+      "repo": "blender_org",
+      "package": "mio3_uv"
+    },
+    {
+      "module": "rigify",
+      "is_extension": false
+    }
+  ],
+  "repositories": []
+}
